@@ -1,0 +1,90 @@
+/* Basic page layout for the login view and styles for the nav "Log in" button */
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: #f7f8fb;
+    color: #0f172a;
+    margin: 0;
+}
+
+/* center the login card and ensure it's below the navbar */
+.login-hero { display: flex; justify-content: center; }
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    margin: 80px 16px;
+    padding: 28px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(15,23,42,0.06);
+}
+
+/* headings */
+.login-container h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+}
+.muted { color: #6b7280; font-size: 14px; }
+
+/* form */
+.login-form { display: grid; gap: 12px; margin-top: 12px; }
+.login-form label { font-size: 14px; }
+.login-form input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #e6e9ef;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #fff;
+}
+
+/* primary submit */
+.btn.btn-primary.login-submit {
+    display: inline-block;
+    width: 100%;
+    padding: 10px 14px;
+    background: #3b82f6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.btn.btn-primary.login-submit:hover { background: #2563eb; }
+
+/* style the nav/link button .btn.btn-secondary */
+.btn.btn-secondary {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 2px solid #6366f1;
+    background: #fff;
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color .14s, color .14s, transform .06s;
+}
+.btn.btn-secondary:hover {
+    background: #4f46e5;
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+/* footer links in form */
+.login-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 6px;
+    font-size: 14px;
+}
+.login-footer a { color: #374151; text-decoration: none; }
+.login-footer a:hover { text-decoration: underline; }
+
+/* navbar .logo img */
+.navbar .logo img {
+    height: 72px;
+    max-width: 220px;
+    width: auto;
+    display: block;
+}

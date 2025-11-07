@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Context Studi — Demo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="demo.css">
+    <link rel="shortcut icon" href="images/20251028_1120_Context Studi Logo Design_simple_compose_01k8n8pjctev0tfe4wjjm2f680 (1).png">
+</head>
+<body>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-content container">
+            <button class="mobile-menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <a class="logo" href="index.html" aria-label="Context Studi home" style="display:inline-block;line-height:1">
+                <img src="images/20251028_1120_Context Studi Logo Design_simple_compose_01k8n8pjctev0tfe4wjjm2f680 (1).png" alt="Context Studi" height="44">
+            </a>
+
+            <div id="nav-links" class="nav-links" role="menu">
+                <a href="features.html">Features</a>
+                <a href="news.html">News</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="company.html">Company</a>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="signup.html" class="btn btn-primary">Get Started</a>
+                <a href="login.html" class="btn btn-secondary">Log in</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="hero" style="margin-top:100px;">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <h1>Learn with Context — See Studi in action</h1>
+                    <p class="lead">Interactive video lessons, AI-driven feedback, and personalized learning paths — demo the core features below.</p>
+
+                    <ul class="benefits">
+                        <li>Adaptive lessons tailored to each learner</li>
+                        <li>Instant, contextual feedback inside video lessons</li>
+                        <li>Seamless curriculum builder for instructors</li>
+                    </ul>
+
+                    <div class="hero-ctas">
+                        <a href="signup.html" class="btn btn-primary">Try the platform</a>
+                        <a href="#interactive-demo" class="btn btn-outline">Interactive demo</a>
+                    </div>
+
+                    <div class="meta">
+                        <span class="stat"><strong>100k+</strong> learners</span>
+                        <span class="stat"><strong>98%</strong> satisfaction</span>
+                    </div>
+                </div>
+
+                <div class="hero-media" id="interactive-demo" aria-hidden="false">
+                    <div class="video-card" role="region" aria-label="Demo video">
+                        <video id="demo-video" playsinline controls preload="metadata" poster="assets/demo-poster.jpg">
+                            <source src="assets/demo-video.mp4" type="video/mp4" />
+                            Your browser does not support the video tag.
+                        </video>
+
+                        <div class="video-overlay">
+                            <div class="video-actions">
+                                <button class="btn btn-ghost" id="jump-quiz">Jump to Quiz</button>
+                                <button class="btn btn-ghost" id="show-transcript">Transcript</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-highlights">
+                        <article class="feature">
+                            <h4>Instant Feedback</h4>
+                            <p>Inline suggestions and explanations while you watch.</p>
+                        </article>
+                        <article class="feature">
+                            <h4>Editable Notes</h4>
+                            <p>Take notes linked to timestamps and export later.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="demo-sections container">
+            <section class="cards">
+                <h2>What you'll experience</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>Live Quizzes</h3>
+                        <p>Pause the lesson and answer targeted questions — get instant scoring and explanations.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Adaptive Pathways</h3>
+                        <p>Lessons adapt to your strengths and weaknesses automatically.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Instructor Tools</h3>
+                        <p>Create assignments, review analytics, and provide feedback inside the timeline.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="testimonials" aria-label="User testimonials">
+                <h2>Trusted by learners & educators</h2>
+                <div class="testimonial-grid">
+                    <blockquote>
+                        "Studi helped me shave weeks off my study time — the contextual feedback is a game changer."
+                        <cite>— Aisha, Student</cite>
+                    </blockquote>
+                    <blockquote>
+                        "Quick to set up and the analytics helped my class improve pass rates by 24%."
+                        <cite>— Prof. Martin</cite>
+                    </blockquote>
+                </div>
+            </section>
+
+            <section id="pricing" class="pricing">
+                <h2>Demo pricing (sample)</h2>
+                <div class="pricing-grid">
+                    <div class="price-card recommended">
+                        <h3>Starter</h3>
+                        <p class="price">$0<span>/trial</span></p>
+                        <ul>
+                            <li>Core demo features</li>
+                            <li>5 lesson uploads</li>
+                            <li>Email support</li>
+                        </ul>
+                        <a class="btn btn-primary" href="signup.html">Start trial</a>
+                    </div>
+                    <div class="price-card">
+                        <h3>Pro</h3>
+                        <p class="price">$49<span>/mo</span></p>
+                        <ul>
+                            <li>Unlimited lessons</li>
+                            <li>Advanced analytics</li>
+                            <li>Priority support</li>
+                        </ul>
+                        <a class="btn btn-outline" href="signup.html">Contact sales</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="faq">
+                <h2>Frequently asked questions</h2>
+                <details>
+                    <summary>How long is the demo?</summary>
+                    <p>The demo lets you explore the main flow for ~15 minutes with sample content.</p>
+                </details>
+                <details>
+                    <summary>Can I import my content?</summary>
+                    <p>Yes — the full product supports common video formats and CSV imports for quizzes.</p>
+                </details>
+            </section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a class="logo" href="index.html">Context Studi</a>
+                <p>AI-driven video learning for faster, smarter outcomes.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Product</h4>
+                <a href="features.html">Features</a>
+                <a href="#pricing">Pricing</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#about">About</a>
+                <a href="#careers">Careers</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <a href="mailto:hello@studi.example">hello@studi.example</a>
+            </div>
+        </div>
+        <div class="copyright">© <span id="year"></span> Studi — All rights reserved.</div>
+    </footer>
+
+    <script>
+        // small interactive niceties (no external dependencies)
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const menuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.getElementById('nav-links');
+        menuBtn && menuBtn.addEventListener('click', () => {
+            const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+            menuBtn.setAttribute('aria-expanded', String(!expanded));
+            navLinks.classList.toggle('open');
+        });
+
+        // Example quick-jump interaction
+        const demoVideo = document.getElementById('demo-video');
+        document.getElementById('jump-quiz')?.addEventListener('click', () => {
+            if (demoVideo) demoVideo.currentTime = Math.min(demoVideo.duration || 0, 45);
+            demoVideo?.play();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+/* filepath: c:\Users\hp\Desktop\INFO SYSTEMS PROJECT WORK- STUDI\news.css */
+/* Context Studi — News page (polished, responsive, accessible) */
+:root{
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --muted: #6b7280;
+    --text: #0f172a;
+    --accent: #00A67E;
+    --accent-2: #2563eb;
+    --radius: 12px;
+    --shadow-sm: 0 6px 18px rgba(15,23,42,0.06);
+    --shadow-lg: 0 18px 48px rgba(15,23,42,0.08);
+    --container: 1200px;
+    --gap: 28px;
+    --transition: 200ms cubic-bezier(.2,.9,.2,1);
+}
+
+/* Reset & base */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+    margin:0;
+    font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.45;
+    font-size:16px;
+}
+
+/* Utility */
+.container{max-width:var(--container);margin:0 auto;padding:0 20px;}
+.lead{color:var(--muted);font-size:1rem;line-height:1.6;}
+.muted{color:var(--muted);}
+
+/* Accessibility helpers */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Layout: Hero */
+.news-hero{
+    padding:72px 0 40px;
+    background:linear-gradient(180deg,var(--bg),#fff);
+}
+.news-hero .container{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.news-hero h1{
+    margin:0;
+    font-size: clamp(28px, 3.5vw, 40px);
+    line-height:1.05;
+    letter-spacing:-0.02em;
+}
+.news-hero .lead{max-width:720px}
+
+/* Grid layout */
+.news-grid{
+    display:grid;
+    grid-template-columns: 2fr 1fr;
+    gap:var(--gap);
+    padding:36px 20px 80px;
+    align-items:start;
+}
+
+/* Featured article (prominent card) */
+.featured-article{
+    grid-column:1 / -1;
+    display:grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap:20px;
+    background:var(--surface);
+    border-radius:var(--radius);
+    overflow:hidden;
+    box-shadow:var(--shadow-lg);
+    transition:transform var(--transition), box-shadow var(--transition);
+}
+.featured-article:focus-within,
+.featured-article:hover{ transform: translateY(-6px); box-shadow: 0 24px 64px rgba(15,23,42,0.10); }
+
+.featured-article .article-image{min-height:260px; background:#eee; display:block;}
+.featured-article .article-image img{
+    width:100%;height:100%;object-fit:cover;display:block;
+}
+.featured-article .article-content{
+    padding:32px;
+    display:flex;flex-direction:column;gap:12px;
+}
+.featured-article .meta{display:flex;gap:12px;align-items:center;font-size:0.95rem;color:var(--muted)}
+.featured-article h2{margin:0;font-size:1.375rem;line-height:1.2}
+.featured-article p{margin:0;color:var(--muted)}
+
+/* News feed (list of cards) */
+.news-feed{display:flex;flex-direction:column;gap:18px}
+.news-card{
+    display:grid;
+    grid-template-columns: 220px 1fr;
+    gap:18px;
+    background:var(--surface);
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:var(--shadow-sm);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+.news-card:focus-within,
+.news-card:hover{ transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+
+.news-card .article-image{min-height:140px; background:#f3f4f6; overflow:hidden;}
+.news-card .article-image img{width:100%;height:100%;object-fit:cover;display:block;}
+.news-card .article-content{padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.news-card h3{margin:0;font-size:1.05rem}
+.news-card p{margin:0;color:var(--muted);font-size:0.95rem}
+
+/* Sidebar (filters, subscribe) */
+.news-sidebar{
+    background:var(--surface);
+    border-radius:var(--radius);
+    padding:20px;
+    box-shadow:var(--shadow-sm);
+    align-self:start;
+    position:relative;
+}
+.sidebar-section{margin-bottom:20px}
+.sidebar-section h4{margin:0 0 10px;font-size:1rem}
+.category-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.category-list a{
+    display:block;padding:8px 12px;border-radius:8px;color:var(--text);text-decoration:none;
+    transition:background var(--transition), color var(--transition);
+}
+.category-list a:hover,
+.category-list a.active{background: rgba(0,166,126,0.08); color:var(--accent);}
+
+/* Forms */
+.newsletter-form{display:grid;gap:10px}
+.newsletter-form input{
+    padding:10px 12px;border-radius:10px;border:1px solid rgba(15,23,42,0.06);font-size:0.95rem;
+}
+.newsletter-form .btn{width:100%}
+
+/* Meta & utilities */
+.meta{display:flex;gap:12px;align-items:center;font-size:0.95rem;color:var(--muted)}
+.category{color:var(--accent);font-weight:600}
+time{color:var(--muted);font-size:0.95rem}
+
+/* Read more */
+.read-more{
+    display:inline-flex;align-items:center;gap:8px;color:var(--accent);text-decoration:none;font-weight:600;
+    margin-top:auto;
+}
+
+/* Footer adjustments inside news page */
+.site-footer .footer-logo{font-weight:700;color:var(--muted)}
+
+/* Navbar logo sizing */
+.navbar .logo img{
+    height:84px; /* slightly larger for visual weight */
+    max-width:360px;
+    width:auto;
+    display:block;
+}
+
+/* Focus & keyboard access */
+a:focus, button:focus, .news-card:focus-within, .featured-article:focus-within{
+    outline:3px solid rgba(37,99,235,0.12);
+    outline-offset:4px;
+}
+a:focus-visible{ outline:2px solid var(--accent-2); outline-offset:3px; }
+
+/* Motion preference */
+@media (prefers-reduced-motion: reduce){
+    *{transition:none!important;animation:none!important}
+}
+
+/* Responsive breakpoints */
+@media (max-width:1100px){
+    .news-grid{ grid-template-columns: 1fr; padding:28px 16px 64px; }
+    .featured-article{ grid-template-columns: 1fr; }
+    .featured-article .article-image{height:320px}
+    .news-card{ grid-template-columns: 1fr; }
+    .news-card .article-image{height:200px}
+    .navbar .logo img{ height:64px; max-width:280px; }
+}
+
+@media (max-width:720px){
+    .news-hero{ padding:48px 0 28px; }
+    .news-hero .container{align-items:flex-start}
+    .featured-article .article-content{padding:20px}
+    .site-footer{padding:28px 16px}
+    .navbar .logo img{ height:56px; max-width:220px; }
+}
+
+/* Small screens */
+@media (max-width:420px){
+    body{font-size:15px}
+    .featured-article .article-image{height:220px}
+    .news-card .article-image{height:160px}
+    .navbar .logo img{ height:48px; max-width:180px; }
+}

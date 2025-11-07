@@ -1,0 +1,176 @@
+:root{
+    --bg:#f4f6f8;
+    --card:#ffffff;
+    --muted:#6b7280;
+    --accent:#00A67E;
+    --accent-dark:#017a5f;
+    --text:#0f172a;
+    --radius:12px;
+    --shadow: 0 10px 30px rgba(15,23,42,0.06);
+    --container:980px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    margin:0;
+    background:linear-gradient(180deg, var(--bg) 0%, #ffffff 100%);
+    color:var(--text);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+}
+
+/* keep content below fixed navbar */
+main, .signup-wrap {
+    padding-top: 96px; /* ensures header & content not hidden behind navbar */
+}
+
+/* center card layout */
+.signup-wrap{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height: calc(100vh - 120px);
+    padding: 32px 18px;
+}
+
+.signup-card{
+    width:100%;
+    max-width:520px;
+    background:var(--card);
+    border-radius:16px;
+    box-shadow:var(--shadow);
+    padding:32px;
+    border:1px solid rgba(15,23,42,0.04);
+}
+
+/* header */
+.title{
+    font-size:20px;
+    font-weight:700;
+    margin:0 0 6px;
+    color:var(--text);
+}
+.subtitle{
+    color:var(--muted);
+    font-size:14px;
+    margin:0 0 20px;
+}
+
+/* form layout */
+.signup-form{
+    display:grid;
+    gap:14px;
+}
+
+.form-row{
+    display:flex;
+    gap:12px;
+}
+.form-group{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+.form-group label{
+    font-size:13px;
+    color:var(--muted);
+}
+.form-group input{
+    height:44px;
+    padding:10px 12px;
+    border-radius:10px;
+    border:1px solid rgba(15,23,42,0.07);
+    background: #fff;
+    font-size:15px;
+    color:var(--text);
+    transition: box-shadow .12s, border-color .12s;
+}
+.form-group input:focus{
+    outline:none;
+    border-color: rgba(0,166,126,0.9);
+    box-shadow: 0 4px 14px rgba(0,166,126,0.08);
+}
+
+/* small helper classes */
+.muted{ color:var(--muted); font-size:13px; }
+.password-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    font-size:13px;
+    color:var(--muted);
+}
+
+/* primary action - scoped to signup card to avoid global conflicts */
+.signup-card .btn-primary,
+.btn-primary {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    padding:12px 14px;
+    border-radius:10px;
+    background:var(--accent);
+    color:white;
+    font-weight:700;
+    border:0;
+    cursor:pointer;
+    transition: transform .08s ease, box-shadow .12s ease, background .12s;
+    box-shadow: 0 10px 30px rgba(0,166,126,0.12);
+}
+.signup-card .btn-primary:hover,
+.btn-primary:hover{
+    transform:translateY(-2px);
+    background:var(--accent-dark);
+}
+
+/* secondary / nav button look (match login.css style) */
+.btn-secondary{
+    display:inline-block;
+    padding:8px 12px;
+    border-radius:8px;
+    border:2px solid rgba(99,102,241,0.12);
+    background:#fff;
+    color:#4f46e5;
+    text-decoration:none;
+    font-weight:600;
+    transition: background-color .14s, color .14s, transform .06s;
+}
+.btn-secondary:hover{
+    background:#4f46e5;
+    color:#fff;
+    transform:translateY(-1px);
+}
+
+/* subtle divider and legal text */
+.divider{
+    height:1px;
+    background:linear-gradient(90deg, rgba(15,23,42,0.03), rgba(15,23,42,0.02));
+    margin:18px 0;
+    border-radius:4px;
+}
+.legal{
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.3;
+}
+
+/* small screens */
+@media (max-width:640px){
+    .signup-card{ padding:22px; border-radius:12px; }
+    .form-row{ flex-direction:column; }
+    .signup-wrap{ padding:24px 14px; min-height: calc(100vh - 96px); }
+}
+
+/* accessibility helpers */
+input:-webkit-autofill { transition: background-color 600000s 0s, color 600000s 0s; }
+
+/* navbar logo */
+.navbar .logo img {
+    height: 72px;
+    max-width: 220px;
+    width: auto;
+    display: block;
+}
